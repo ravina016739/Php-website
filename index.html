@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PHP</title>
+    <style>
+        /* Reset default styles */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background-color: rgb(17 143 158);
+            color: #edf1f2;
+        }
+
+        .container {
+            display: flex;
+            min-height: 100vh;
+        }
+
+        nav {
+  background-color: #333; /* optional blue bar at top */
+  padding: 15px 0;
+  text-align: center;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav ul li {
+  display: inline-block;
+  margin: 0 20px;
+}
+
+nav ul li a {
+  text-decoration: none;
+  color: #edf1f2;
+  font-weight: bold;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+nav ul li a:hover {
+  color: #c42323;
+}
+
+/* add padding to body so content doesn't hide behind navbar */
+body {
+  margin: 0;
+  padding-top: 70px;
+}
+
+        /* Main Content */
+        .main-content {
+            flex-grow: 1;
+            padding: 40px;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .frame {
+            border: 5px solid white;
+            padding: 50px 60px;
+            background-color: #333;
+            border-radius: 15px;
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+
+        .frame:hover {
+            transform: scale(1.02);
+            background-color: #c42323;
+            border: 10px solid white;
+        }
+
+        h1 {
+            color: #edf1f2;
+            margin-bottom: 10px;
+            font-size: 38px;
+            letter-spacing: 1px;
+        }
+
+        h2 {
+            color: #edf1f2;
+            margin-top: 10px;
+            font-size: 24px;
+        }
+
+        p {
+            color: #edf1f2;
+            font-size: 18px;
+            margin: 5px 0;
+        }
+
+        /* Footer Centered at Bottom */
+        footer {
+            position: fixed;
+            bottom: 10px; /* Small gap from bottom */
+            left: 0;
+            width: 100%;
+            text-align: center;
+            font-weight: bold;
+            font-size: 16px;
+            color: #2b3e50;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- Sidebar Navigation -->
+    <nav class="navbar">
+        <ul class="navlist">
+            <li><a href="#">Home</a></li>
+            <li><a href="prog.html">Programs</a></li>
+            <li><a href="about.html">About</a></li>
+        </ul>
+    </nav>
+
+    <!-- Main Content -->
+    <section class="main-content">
+        <div class="frame">
+            <h1>PHP</h1>
+            <h2>RAVINA</h2>
+            <p>4122/24</p>
+            <p>BCA - 3rd Year</p>
+            <h2>PRESENTED TO: Gaurav Kumar</h2>
+        </div>
+    </section>
+</div>
+
+<footer>
+    <p>© 2025 PHP Project </p>
+</footer>
+
+</body>
+</html>
